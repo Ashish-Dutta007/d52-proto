@@ -1,0 +1,7 @@
+Flask==3.0.0
+flask-cors==4.0.0
+geopandas==0.14.2
+shapely==2.0.3
+pyproj==3.6.1
+fiona==1.9.6
+rtree==1.2.0
